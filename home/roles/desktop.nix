@@ -29,7 +29,13 @@
   # 転送した場合にのみ存在するオプションのため、Stylix を有効化しない WSL ホストにも
   # 無条件 import される home/programs/hyprland ではなく、Stylix を有効化する
   # ホストだけが import する desktop role 側に置く。
-  stylix.targets.hyprland.enable = false;
-  stylix.targets.waybar.enable = false;
-  stylix.targets.swaync.enable = false;
+  stylix.targets = {
+    hyprland.enable = false;
+    waybar.enable = false;
+    swaync.enable = false;
+
+    # river は使っていないが、Stylix の river ターゲットは既定で有効なため、
+    # 改名済みの wayland.windowManager.river.settings へ書き込んで警告が出る
+    river.enable = false;
+  };
 }
