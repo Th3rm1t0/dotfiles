@@ -63,6 +63,9 @@ in
       defaultEditor = true;
       viAlias = true;
       vimAlias = true;
+      # プラグインはすべて Lua 製で、Python / Ruby のリモートプラグインを使わない
+      withPython3 = false;
+      withRuby = false;
       extraPackages = with pkgs; [
         go
         gopls

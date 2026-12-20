@@ -13,6 +13,8 @@
   config = lib.mkIf config.dotfiles.programs.hyprland.enable {
     wayland.windowManager.hyprland = {
       enable = true;
+      # settings を hyprlang 形式で書いているため、Lua 形式へ移行するまでは旧既定値を維持する
+      configType = "hyprlang";
       settings = {
         "$mod" = "SUPER";
         bind = [

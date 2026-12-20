@@ -117,6 +117,9 @@ in
 
   stylix = {
     enable = true;
+    # nixpkgs unstable と Stylix master を追従しており、Stylix 側の release 値の更新が
+    # nixpkgs のリリース番号の繰り上がりに遅れるたびに警告が出るため無効化する
+    enableReleaseChecks = false;
     base16Scheme = "${pkgs.base16-schemes}/share/themes/nord.yaml";
     polarity = "dark";
     fonts.monospace = {
