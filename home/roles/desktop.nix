@@ -37,5 +37,9 @@
     # river は使っていないが、Stylix の river ターゲットは既定で有効なため、
     # 改名済みの wayland.windowManager.river.settings へ書き込んで警告が出る
     river.enable = false;
+
+    # zen-browser のプロファイルは Zen 自身が作成しており home-manager で宣言していない。
+    # profileNames がないとターゲットは何も適用しないため無効化する
+    zen-browser.enable = false;
   };
 }
